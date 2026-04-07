@@ -24,18 +24,15 @@
       0 => 'Fruitcake\\Cors\\CorsServiceProvider',
     ),
   ),
-  'laravel-frontend-presets/material-dashboard' => 
+  'intervention/image' => 
   array (
-    'providers' => 
+    'aliases' => 
     array (
-      0 => 'LaravelFrontendPresets\\MaterialPreset\\MaterialPresetServiceProvider',
+      'Image' => 'Intervention\\Image\\Facades\\Image',
     ),
-  ),
-  'laravel/legacy-factories' => 
-  array (
     'providers' => 
     array (
-      0 => 'Illuminate\\Database\\Eloquent\\LegacyFactoryServiceProvider',
+      0 => 'Intervention\\Image\\ImageServiceProvider',
     ),
   ),
   'laravel/sail' => 
@@ -50,13 +47,6 @@
     'providers' => 
     array (
       0 => 'Laravel\\Tinker\\TinkerServiceProvider',
-    ),
-  ),
-  'laravel/ui' => 
-  array (
-    'providers' => 
-    array (
-      0 => 'Laravel\\Ui\\UiServiceProvider',
     ),
   ),
   'nesbot/carbon' => 
