@@ -1,0 +1,4 @@
+After running: php artisan storage:link
+This directory becomes a symlink to: storage/app/public/
+All uploaded images (project thumbnails, client logos, blog images, team photos)
+will be stored there and served from /storage/uploads/

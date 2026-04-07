@@ -1,0 +1,8 @@
+[2026-04-02 15:03:09] local.INFO: addDeliverable called {"service_id":1,"request_all":{"_token":"w7TrTrXQN01rARRqP5bJ7tANlOIf9kyKFVAuvpgR","title":"test deliverable","description":"test"}} 
+[2026-04-02 15:03:09] local.INFO: Deliverable created {"deliverable":{"service_id":1,"title":"test deliverable","description":"test","order":4,"id":23}} 
+[2026-04-02 15:32:10] local.INFO: addDeliverable called {"service_id":1,"request_all":{"_token":"w7TrTrXQN01rARRqP5bJ7tANlOIf9kyKFVAuvpgR","title":"test","description":"dummy"}} 
+[2026-04-02 15:32:10] local.INFO: Deliverable created {"deliverable":{"service_id":1,"title":"test","description":"dummy","order":5,"id":24}} 
+[2026-04-02 15:32:40] local.INFO: addDeliverable called {"service_id":1,"request_all":{"_token":"w7TrTrXQN01rARRqP5bJ7tANlOIf9kyKFVAuvpgR","title":"test1","description":"dummy1"}} 
+[2026-04-02 15:32:40] local.INFO: Deliverable created {"deliverable":{"service_id":1,"title":"test1","description":"dummy1","order":6,"id":25}} 
+[2026-04-02 15:37:46] local.INFO: addDeliverable called {"service_id":8,"request_all":{"_token":"w7TrTrXQN01rARRqP5bJ7tANlOIf9kyKFVAuvpgR","title":"f1","description":"fw"}} 
+[2026-04-02 15:37:46] local.INFO: Deliverable created {"deliverable":{"service_id":8,"title":"f1","description":"fw","order":1,"id":26}} 
